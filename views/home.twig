@@ -1,0 +1,13 @@
+{% extends 'layout.twig' %}
+
+{% block title %}Home Page{% endblock %}
+
+{% block content %}
+    <h1>Home Page</h1>
+    <a href='/about'>About</a><br/>
+    {% for id in posts %}
+    <a href="/posts/{{ id }}">Post {{ id }}</a><br/>
+    {% endfor %}
+    Your browser: {{ userAgent }}<br/>
+    Token: {{ token }}<br/>
+{% endblock %}
